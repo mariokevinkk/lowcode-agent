@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Asisten Dosen UKDW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Penggunaan font Inter dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-famila
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+        header {
+            background-color: #004d40; /* Warna UKDW/hijau tua */
+            color: #ffffff;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+        }
+        h2 {
+            color: #004d40;
+            font-size: 1.75rem;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #00695c;
+            font-size: 1.25rem;
+            margin-top: 15px;
+        }
+        ul, ol {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e0f2f1; /* Warna hijau muda */
+            color: #004d40;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .status-open {
+            color: #1b5e20;
+            font-weight: 600;
+        }
+        .status-close {
+            color: #b71c1c;
+            font-weight: 600;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9rem;
+            color: #777;
+        }
+        a {
+            color: #00695c;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="top">
+        <header>
+            <h1>Sistem Informasi Asisten Dosen (SI-Asdos) UKDW</h1>
+            <p class="text-lg mt-2">Portal Resmi Informasi Pendaftaran dan Persyaratan Asisten Dosen</p>
+        </header>
+
+        <main>
+            <section id="makul-lowongan">
+                <h2>📚 Mata Kuliah yang Membuka Lowongan Asdos</h2>
+                <p>Berikut adalah daftar mata kuliah yang membutuhkan Asisten Dosen untuk Semester Ganjil 2025/2026. Status lowongan diperbarui secara berkala.</p>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Kode Makul</th>
+                                <th>Nama Mata Kuliah</th>
+                                <th>Fakultas/Prodi</th>
+                                <th>Dosen Pengampu</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>SI1201</td>
+                                <td>Algoritma & Pemrograman 1 (Praktikum)</td>
+                                <td>Teknologi Informasi</td>
+                                <td>Dr. Rina Widyanti</td>
+                                <td><span class="status-open">Buka</span></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>AK2105</td>
+                                <td>Akuntansi Biaya (Asistensi)</td>
+                                <td>Bisnis dan Kewirausahaan</td>
+                                <td>Prof. Budi Santoso</td>
+                                <td><span class="status-open">Buka</span></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>TE3310</td>
+                                <td>Rangkaian Digital (Lab)</td>
+                                <td>Teknik Elektro</td>
+                                <td>Ir. Hartono, M.Eng.</td>
+                                <td><span class="status-close">Tutup</span></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>TIK101</td>
+                                <td>Pengantar Teknologi Informasi</td>
+                                <td>Fakultas Semua</td>
+                                <td>Dra. Nia Kurniawan</td>
+                                <td><span class="status-open">Buka</span></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>FK2203</td>
+                                <td>Biokimia Dasar (Praktikum)</td>
+                                <td>Kedokteran</td>
+                                <td>Dr. Med. Susilo</td>
+                                <td><span class="status-open">Buka</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <hr>
+
+            <!-- Bagian ini dipertahankan dari versi sebelumnya -->
+            <section id="pengertian">
+                <h2>✨ Apa Itu Asisten Dosen?</h2>
+                <p><strong>Asisten Dosen (Asdos)</strong> adalah mahasiswa berprestasi yang ditugaskan untuk membantu dosen dalam kegiatan akademik, seperti asistensi praktikum, tutorial, koreksi tugas, dan pengawasan ujian (tergantung kebijakan fakultas/program studi).</p>
+            </section>
+
+            <hr>
+
+            <section id="persyaratan">
+                <h2>✅ Persyaratan Umum Pendaftaran</h2>
+                <ul>
+                    <li>Terdaftar aktif sebagai mahasiswa Program Studi/Fakultas di UKDW.</li>
+                    <li>Minimal telah menempuh semester tertentu (misal: minimal semester 4).</li>
+                    <li>Memiliki Indeks Prestasi Kumulatif (IPK) minimal tertentu (misal: minimal 3.00).</li>
+                    <li>Memiliki nilai mata kuliah yang diampu minimal A- atau B+.</li>
+                    <li>Mendapatkan rekomendasi dari Dosen mata kuliah yang bersangkutan atau Ketua Program Studi.</li>
+                    <li>Tidak sedang menjabat sebagai Asisten Dosen untuk lebih dari 2 mata kuliah lain.</li>
+                </ul>
+            </section>
+
+            <hr>
+
+            <section id="cara-mendaftar">
+                <h2>📝 Cara Mendaftar Asisten Dosen</h2>
+                <ol>
+                    <li><strong>Cek Kebutuhan:</strong> Periksa pengumuman resmi dari Program Studi/Fakultas mengenai mata kuliah mana saja yang membutuhkan Asisten Dosen. (Lihat tabel di atas)</li>
+                    <li><strong>Ambil Formulir:</strong> Dapatkan formulir pendaftaran Asisten Dosen dari Kantor Program Studi atau unduh dari website resmi (jika tersedia).</li>
+                    <li><strong>Lengkapi Dokumen:</strong> Siapkan dokumen pendukung seperti:
+                        <ul>
+                            <li>Transkrip Nilai terbaru.</li>
+                            <li>Formulir pendaftaran yang sudah diisi.</li>
+                            <li>Surat Rekomendasi (jika diperlukan).</li>
+                            <li>Curriculum Vitae (CV) singkat.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Wawancara/Seleksi:</strong> Ikuti proses wawancara atau seleksi yang diadakan oleh Dosen mata kuliah atau tim seleksi Program Studi.</li>
+                    <li><strong>Pengumuman:</strong> Tunggu pengumuman hasil seleksi yang biasanya ditempel di papan pengumuman fakultas atau diumumkan via email.</li>
+                </ol>
+                <p><strong>Catatan:</strong> Prosedur pendaftaran dapat berbeda untuk setiap Fakultas/Program Studi. Selalu konfirmasi dengan pihak terkait.</p>
+            </section>
+
+            <hr>
+
+            <section id="deadline-dan-jam">
+                <h2>⏰ Informasi Penting (Contoh Data)</h2>
+
+                <h3>A. Periode Pendaftaran</h3>
+                <p>Pendaftaran Asisten Dosen untuk Semester Ganjil 2025/2026 dibuka pada:</p>
+                <p><strong>Batas Akhir Pendaftaran (Deadline):</strong> <span class="status-close">**Jumat, 13 Desember 2025**</span></p>
+                <p>Waktu: Pukul 16:00 WIB (Semua dokumen harus sudah diserahkan).</p>
+
+                <h3>B. Jam Layanan Administrasi</h3>
+                <p>Mahasiswa yang ingin berkonsultasi mengenai pendaftaran Asdos/Administrasi disarankan datang pada jam-jam berikut (disesuaikan dengan Program Studi/Kantor):</p>
+                <div class="table-container">
+                    <table border="1">
+                        <caption>Jadwal Layanan Administrasi Program Studi (Contoh)</caption>
+                        <thead>
+                            <tr>
+                                <th>Hari</th>
+                                <th>Pagi (WIB)</th>
+                                <th>Siang (WIB)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Senin - Kamis</td>
+                                <td>08:00 - 12:00</td>
+                                <td>13:00 - 16:00</td>
+                            </tr>
+                            <tr>
+                                <td>Jumat</td>
+                                <td>08:00 - 11:30</td>
+                                <td>14:00 - 16:00</td>
+                            </tr>
+                            <tr>
+                                <td>Sabtu/Minggu</td>
+                                <td colspan="2">Tutup / Libur</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p><strong>Penting:</strong> Untuk bertemu dosen pengampu mata kuliah secara spesifik, harap buat janji terlebih dahulu melalui email/kontak yang bersangkutan.</p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Kontak: (0274) XXXX XXXX | Email: akademik@ukdw.ac.id | © 2025 UKDW.</p>
+            <p><a href="#top">Kembali ke Atas</a></p>
+        </footer>
+    </div>
+</body>
+</html>
